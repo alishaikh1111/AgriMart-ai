@@ -1,0 +1,128 @@
+[
+  {
+    "_id": "id_mx00j2jf_9t2ti",
+    "createdAt": "2026-11-28T06:11:56.955Z",
+    "updatedAt": "2026-11-28T06:11:56.955Z",
+    "orderNumber": "AGRI-TEST-5963",
+    "userId": "id_mwzzb6y6_bfq5y",
+    "userName": "Amit Sharma",
+    "userEmail": "customer@agriamart.ai",
+    "userPhone": "+91 98111 22334",
+    "items": [
+      {
+        "productId": "id_mwzzb6y7_a14hj",
+        "name": "Fresh Alphonso Mangoes (Ratnagiri Hapus)",
+        "price": 850,
+        "quantity": 2,
+        "unit": "pack",
+        "sellerId": "id_mwzzb6y5_p64ll"
+      }
+    ],
+    "shippingAddress": {
+      "fullName": "Amit Sharma",
+      "phone": "+91 98111 22334",
+      "village": "Baramati",
+      "district": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411038"
+    },
+    "paymentMethod": "Cash on Delivery",
+    "paymentStatus": "Pending",
+    "orderStatus": "Placed",
+    "totalPrice": 1700,
+    "trackingHistory": [
+      {
+        "status": "Placed",
+        "timestamp": "2026-11-28T06:11:56.955Z",
+        "note": "Order placed"
+      }
+    ]
+  },
+  {
+    "_id": "id_mx000the_aph17",
+    "createdAt": "2026-11-28T05:57:45.410Z",
+    "updatedAt": "2026-11-28T05:57:45.410Z",
+    "orderNumber": "AGRI-945065",
+    "userId": "id_mwzzt4xv_ffjhl",
+    "userName": "ali",
+    "userEmail": "ali@gmail.com",
+    "userPhone": "9373055894",
+    "items": [
+      {
+        "productId": "id_mwzzb6y7_qn57l",
+        "name": "BeamShield Tricyclazole 75% WP Rice Blast Fungicide (250g)",
+        "category": "Fungicides",
+        "price": 360,
+        "quantity": 1,
+        "unit": "pack",
+        "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=80",
+        "sellerId": "id_mwzzb6y6_b8qed",
+        "sellerName": "Kisan Suvidha Agro Chemicals",
+        "sellerType": "seller"
+      }
+    ],
+    "shippingAddress": {
+      "fullName": "ali",
+      "phone": "9373055894",
+      "addressLine": "yeola nagar rod",
+      "village": "yeola",
+      "district": "nashik",
+      "state": "Maharashtra",
+      "pincode": "411038"
+    },
+    "paymentMethod": "Cash on Delivery",
+    "paymentStatus": "Pending",
+    "paymentResult": null,
+    "orderStatus": "Placed",
+    "itemsPrice": 360,
+    "shippingPrice": 50,
+    "taxPrice": 18,
+    "totalPrice": 428,
+    "trackingHistory": [
+      {
+        "status": "Placed",
+        "timestamp": "2026-11-28T05:57:45.410Z",
+        "note": "Order successfully placed on Agriamart AI"
+      }
+    ]
+  },
+  {
+    "_id": "id_mwzzk5qh_qnw7g",
+    "createdAt": "2026-11-28T05:44:48.137Z",
+    "updatedAt": "2026-11-28T05:44:48.137Z",
+    "orderNumber": "AGRI-TEST-6336",
+    "userId": "id_mwzzb6y6_bfq5y",
+    "userName": "Amit Sharma",
+    "userEmail": "customer@agriamart.ai",
+    "userPhone": "+91 98111 22334",
+    "items": [
+      {
+        "productId": "id_mwzzb6y7_a14hj",
+        "name": "Fresh Alphonso Mangoes (Ratnagiri Hapus)",
+        "price": 850,
+        "quantity": 2,
+        "unit": "pack",
+        "sellerId": "id_mwzzb6y5_p64ll"
+      }
+    ],
+    "shippingAddress": {
+      "fullName": "Amit Sharma",
+      "phone": "+91 98111 22334",
+      "village": "Baramati",
+      "district": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411038"
+    },
+    "paymentMethod": "Cash on Delivery",
+    "paymentStatus": "Pending",
+    "orderStatus": "Placed",
+    "totalPrice": 1700,
+    "trackingHistory": [
+      {
+        "status": "Placed",
+        "timestamp": "2026-11-28T05:44:48.136Z",
+        "note": "Order placed"
+      }
+    ]
+  }
+]

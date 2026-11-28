@@ -1,0 +1,152 @@
+[
+  {
+    "_id": "id_mwzzb6y1_pv7ut",
+    "createdAt": "2026-11-28T05:37:49.801Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Fruits",
+    "slug": "fruits",
+    "type": "farmer",
+    "image": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=600&q=80",
+    "description": "Farm fresh seasonal fruits harvested with care."
+  },
+  {
+    "_id": "id_mwzzb6y2_kgirn",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Vegetables",
+    "slug": "vegetables",
+    "type": "farmer",
+    "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80",
+    "description": "Fresh, pesticide-tested daily green vegetables."
+  },
+  {
+    "_id": "id_mwzzb6y2_6m9io",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Grains",
+    "slug": "grains",
+    "type": "farmer",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=600&q=80",
+    "description": "Premium staple grains directly from farm harvest."
+  },
+  {
+    "_id": "id_mwzzb6y2_qmthx",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Pulses",
+    "slug": "pulses",
+    "type": "farmer",
+    "image": "https://images.unsplash.com/photo-1585994192701-f1e5616b245e?auto=format&fit=crop&w=600&q=80",
+    "description": "Protein-rich organic pulses and lentils."
+  },
+  {
+    "_id": "id_mwzzb6y2_rguna",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Spices",
+    "slug": "spices",
+    "type": "farmer",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&q=80",
+    "description": "Authentic farm-ground aromatic Indian spices."
+  },
+  {
+    "_id": "id_mwzzb6y2_16mt7",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Flowers",
+    "slug": "flowers",
+    "type": "farmer",
+    "image": "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=600&q=80",
+    "description": "Fresh commercial marigold, rose, and floral harvests."
+  },
+  {
+    "_id": "id_mwzzb6y2_f1jdb",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Other Agricultural Products",
+    "slug": "other-farm",
+    "type": "farmer",
+    "image": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=600&q=80",
+    "description": "Sugarcane, cotton bales, jaggery, and honey."
+  },
+  {
+    "_id": "id_mwzzb6y2_h6wlo",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Fertilizers",
+    "slug": "fertilizers",
+    "type": "seller",
+    "image": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?auto=format&fit=crop&w=600&q=80",
+    "description": "Chemical and blended macro/micronutrient crop boosters."
+  },
+  {
+    "_id": "id_mwzzb6y2_ln6qg",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Organic Fertilizers",
+    "slug": "organic-fertilizers",
+    "type": "seller",
+    "image": "https://images.unsplash.com/photo-1628352081506-83c43123ed6d?auto=format&fit=crop&w=600&q=80",
+    "description": "Bio-stimulants, vermicompost, seaweed, and humic tonic."
+  },
+  {
+    "_id": "id_mwzzb6y2_ggamo",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Pesticides",
+    "slug": "pesticides",
+    "type": "seller",
+    "image": "https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=600&q=80",
+    "description": "Broad-spectrum crop protection solutions."
+  },
+  {
+    "_id": "id_mwzzb6y2_1i2ht",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Insecticides",
+    "slug": "insecticides",
+    "type": "seller",
+    "image": "https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&w=600&q=80",
+    "description": "Targeted control for bollworms, whiteflies, aphids & mites."
+  },
+  {
+    "_id": "id_mwzzb6y2_3db07",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Fungicides",
+    "slug": "fungicides",
+    "type": "seller",
+    "image": "https://images.unsplash.com/photo-1592417817098-8f3d6910985b?auto=format&fit=crop&w=600&q=80",
+    "description": "Anti-fungal shields against blights, blast, and mildews."
+  },
+  {
+    "_id": "id_mwzzb6y2_jrrh4",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Seeds",
+    "slug": "seeds",
+    "type": "seller",
+    "image": "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=600&q=80",
+    "description": "High-yielding hybrid and certified disease-tolerant seeds."
+  },
+  {
+    "_id": "id_mwzzb6y2_0dgjz",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Farming Equipment",
+    "slug": "farming-equipment",
+    "type": "seller",
+    "image": "https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&w=600&q=80",
+    "description": "Sprayers, pruning tools, sticky traps, and harvesting gear."
+  },
+  {
+    "_id": "id_mwzzb6y2_rxs21",
+    "createdAt": "2026-11-28T05:37:49.802Z",
+    "updatedAt": "2026-11-28T05:37:49.802Z",
+    "name": "Irrigation Equipment",
+    "slug": "irrigation-equipment",
+    "type": "seller",
+    "image": "https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=format&fit=crop&w=600&q=80",
+    "description": "Drip lines, micro-sprinklers, venturi injectors, and valves."
+  }
+]

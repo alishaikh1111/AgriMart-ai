@@ -1,0 +1,85 @@
+[
+  {
+    "_id": "id_mx00j2ja_swlxn",
+    "createdAt": "2026-11-28T06:11:56.950Z",
+    "updatedAt": "2026-11-28T06:11:56.951Z",
+    "name": "Ali Shaikh (Website Owner)",
+    "email": "alishaikh@gmail.com",
+    "phone": "+91 93730 55894",
+    "password": "47348edd268b9c7faf89b26186c689fc:03f31b263415f97e429c4bb15a3e3ef884b3006997d8a8ad5a31a5dd3fc34a22738528197368dece460d2ad90ce9c85d1ffe0ea2f028c10b29eed72fea9ec1b5",
+    "secondaryHash": "73bb2179b2439cf8951ebbfea889af94:beb6e040a6a7d8dd1241e54f71b1ff63b3f2dc7239f1c5166a36c0e5b0a5fc4f93d5b47412d9ae4ffe890d85e7a7ece9793404337d10c39b129ac58188fe0673",
+    "role": "admin",
+    "isBlocked": false
+  },
+  {
+    "_id": "id_mwzzt4xv_ffjhl",
+    "createdAt": "2026-11-28T05:51:47.011Z",
+    "updatedAt": "2026-11-28T05:51:47.011Z",
+    "name": "ali",
+    "email": "ali@gmail.com",
+    "phone": "9373055894",
+    "password": "73bb2179b2439cf8951ebbfea889af94:beb6e040a6a7d8dd1241e54f71b1ff63b3f2dc7239f1c5166a36c0e5b0a5fc4f93d5b47412d9ae4ffe890d85e7a7ece9793404337d10c39b129ac58188fe0673",
+    "role": "farmer",
+    "village": "yeola",
+    "district": "nashik",
+    "state": "Maharashtra",
+    "farmDetails": "Standard crop farming",
+    "isBlocked": false
+  },
+  {
+    "_id": "id_mwzzb6y6_bfq5y",
+    "createdAt": "2026-11-28T05:37:49.806Z",
+    "updatedAt": "2026-11-28T05:37:49.806Z",
+    "name": "Amit Sharma",
+    "email": "customer@agriamart.ai",
+    "phone": "+91 98111 22334",
+    "password": "ae7c45f6c5e8b2732c6bda1727438e4a:4a76dff0f3690d995feb439b2b5f203767bd8a898426282f2e4ae62830cacb7b8c858f96aca3315ece839df066837355c85c389ade424f4b13616338bea93159",
+    "role": "customer",
+    "address": {
+      "street": "B-402 Greenfield Heights, Kothrud",
+      "city": "Pune",
+      "district": "Pune",
+      "state": "Maharashtra",
+      "pincode": "411038"
+    },
+    "isBlocked": false
+  },
+  {
+    "_id": "id_mwzzb6y6_b8qed",
+    "createdAt": "2026-11-28T05:37:49.806Z",
+    "updatedAt": "2026-11-28T05:37:49.806Z",
+    "name": "Sanjay Deshmukh",
+    "shopName": "Kisan Suvidha Agro Chemicals",
+    "ownerName": "Sanjay Deshmukh",
+    "email": "seller@agriamart.ai",
+    "phone": "+91 98220 54321",
+    "password": "b68e1ff52d6789be782459aa56bd607a:5ce2c84cac9edf5b9b707c3efd2302276ca6c7627cb8dac27985889085e2bc4614e4d35fd3b5b9f949dea5a87c577b350dbaca3a3972322087f3f745f2cf14af",
+    "role": "seller",
+    "shopAddress": {
+      "street": "Shop No. 12, Market Yard",
+      "city": "Sangli",
+      "district": "Sangli",
+      "state": "Maharashtra",
+      "pincode": "416416"
+    },
+    "gstNumber": "27AABCU9603R1ZM",
+    "isApproved": true,
+    "verificationStatus": "verified",
+    "isBlocked": false
+  },
+  {
+    "_id": "id_mwzzb6y5_p64ll",
+    "createdAt": "2026-11-28T05:37:49.805Z",
+    "updatedAt": "2026-11-28T05:37:49.805Z",
+    "name": "Rameshwar Patil",
+    "email": "farmer@agriamart.ai",
+    "phone": "+91 94231 87654",
+    "password": "10dcc1bb4280fe2152c42e62e42110b8:cc6feb085ca38fd087e83b685cc24f988da234de9ffce10d8622a995970ab4e897a133c3f7cbe86376dd0074dc699cbe277cef29129139048c97bb7b340658ea",
+    "role": "farmer",
+    "village": "Baramati",
+    "district": "Pune",
+    "state": "Maharashtra",
+    "farmDetails": "15 Acres organic sugarcane, pomegranate, and seasonal vegetables.",
+    "isBlocked": false
+  }
+]

@@ -1,0 +1,428 @@
+[
+  {
+    "_id": "id_mwzzb6y7_a14hj",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T06:11:56.956Z",
+    "name": "Fresh Alphonso Mangoes (Ratnagiri Hapus)",
+    "category": "Fruits",
+    "sellerType": "farmer",
+    "sellerId": "id_mwzzb6y5_p64ll",
+    "sellerName": "Rameshwar Patil",
+    "description": "Naturally ripened GI-tagged Ratnagiri Alphonso mangoes. Rich golden pulp with unparalleled aroma and sweetness. Zero carbide used.",
+    "price": 850,
+    "unit": "pack",
+    "availableQuantity": 116,
+    "images": [
+      "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Pawas",
+      "district": "Ratnagiri",
+      "state": "Maharashtra",
+      "pincode": "415616"
+    },
+    "contactDetails": {
+      "phone": "+91 94231 87654",
+      "email": "farmer@agriamart.ai"
+    },
+    "status": "approved",
+    "rating": 4.9,
+    "numReviews": 38,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "_id": "id_mwzzb6y7_stdkx",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "name": "Organic Desi Tomatoes (Vine-Ripened)",
+    "category": "Vegetables",
+    "sellerType": "farmer",
+    "sellerId": "id_mwzzb6y5_p64ll",
+    "sellerName": "Rameshwar Patil",
+    "description": "Plump, juicy, field-grown country tomatoes. High lycopene content, freshly plucked on order day directly from our Baramati farm.",
+    "price": 32,
+    "unit": "kg",
+    "availableQuantity": 450,
+    "images": [
+      "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Baramati",
+      "district": "Pune",
+      "state": "Maharashtra",
+      "pincode": "413102"
+    },
+    "contactDetails": {
+      "phone": "+91 94231 87654",
+      "email": "farmer@agriamart.ai"
+    },
+    "status": "approved",
+    "rating": 4.8,
+    "numReviews": 24,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "_id": "id_mwzzb6y7_ewek1",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "name": "Nashik Red Onions (Export Grade)",
+    "category": "Vegetables",
+    "sellerType": "farmer",
+    "sellerId": "id_mwzzb6y5_p64ll",
+    "sellerName": "Rameshwar Patil",
+    "description": "Crisp, pungent Lasalgaon export quality onions with high dry matter and exceptional shelf storage life.",
+    "price": 28,
+    "unit": "kg",
+    "availableQuantity": 1200,
+    "images": [
+      "https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Lasalgaon",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "pincode": "422306"
+    },
+    "contactDetails": {
+      "phone": "+91 94231 87654",
+      "email": "farmer@agriamart.ai"
+    },
+    "status": "approved",
+    "rating": 4.7,
+    "numReviews": 45,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "_id": "id_mwzzb6y7_64lvk",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "name": "Sharbati Gold Wheat (Unpolished)",
+    "category": "Grains",
+    "sellerType": "farmer",
+    "sellerId": "id_mwzzb6y5_p64ll",
+    "sellerName": "Rameshwar Patil",
+    "description": "Whole grain Sehore Sharbati wheat grown in rich black soils. Known as the king of wheat for soft, sweet rotis.",
+    "price": 48,
+    "unit": "kg",
+    "availableQuantity": 2500,
+    "images": [
+      "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Sehore",
+      "district": "Sehore",
+      "state": "Madhya Pradesh",
+      "pincode": "466001"
+    },
+    "contactDetails": {
+      "phone": "+91 94231 87654",
+      "email": "farmer@agriamart.ai"
+    },
+    "status": "approved",
+    "rating": 4.9,
+    "numReviews": 52,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "_id": "id_mwzzb6y7_fu00t",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "name": "Organic Tur Dal (Pigeon Pea - Unpolished)",
+    "category": "Pulses",
+    "sellerType": "farmer",
+    "sellerId": "id_mwzzb6y5_p64ll",
+    "sellerName": "Rameshwar Patil",
+    "description": "Authentic Marathwada unpolished desi tur dal. Free from artificial color or oil coating, high protein retention.",
+    "price": 165,
+    "unit": "kg",
+    "availableQuantity": 800,
+    "images": [
+      "https://images.unsplash.com/photo-1585994192701-f1e5616b245e?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Latur",
+      "district": "Latur",
+      "state": "Maharashtra",
+      "pincode": "413512"
+    },
+    "contactDetails": {
+      "phone": "+91 94231 87654",
+      "email": "farmer@agriamart.ai"
+    },
+    "status": "approved",
+    "rating": 4.9,
+    "numReviews": 19,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "_id": "id_mwzzb6y7_16x87",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "name": "Salem Turmeric Finger (High Curcumin 5.2%)",
+    "category": "Spices",
+    "sellerType": "farmer",
+    "sellerId": "id_mwzzb6y5_p64ll",
+    "sellerName": "Rameshwar Patil",
+    "description": "Farm-cured dried turmeric whole fingers with intense natural aroma and high medicinal curcumin level.",
+    "price": 210,
+    "unit": "kg",
+    "availableQuantity": 600,
+    "images": [
+      "https://images.unsplash.com/photo-1615485500704-8e990f9900f7?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Salem",
+      "district": "Salem",
+      "state": "Tamil Nadu",
+      "pincode": "636001"
+    },
+    "contactDetails": {
+      "phone": "+91 94231 87654",
+      "email": "farmer@agriamart.ai"
+    },
+    "status": "approved",
+    "rating": 4.8,
+    "numReviews": 16,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "_id": "id_mwzzb6y7_cx88n",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "name": "IFFCO Nano Urea Liquid (500 ml Bottle)",
+    "category": "Fertilizers",
+    "sellerType": "seller",
+    "sellerId": "id_mwzzb6y6_b8qed",
+    "sellerName": "Kisan Suvidha Agro Chemicals",
+    "description": "Revolutionary nanotechnology-based nitrogen fertilizer. One 500 ml bottle replaces one conventional 45 kg bag of urea.",
+    "price": 225,
+    "unit": "piece",
+    "availableQuantity": 350,
+    "images": [
+      "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Market Yard",
+      "district": "Sangli",
+      "state": "Maharashtra",
+      "pincode": "416416"
+    },
+    "contactDetails": {
+      "phone": "+91 98220 54321",
+      "email": "seller@agriamart.ai"
+    },
+    "fertilizerInfo": {
+      "usageInstructions": "Mix 2-4 ml Nano Urea per litre of water and spray on crop foliage at active tillering and pre-flowering stages.",
+      "safetyWarnings": "Store in cool dry place away from direct sunlight. Keep out of reach of children.",
+      "activeIngredients": "Nano Nitrogen (4.0% w/v), particle size 20-50 nm",
+      "targetCrops": "Paddy, Wheat, Maize, Cotton, Tomato, Sugarcane, Potato",
+      "npkRatio": "4-0-0"
+    },
+    "status": "approved",
+    "rating": 4.9,
+    "numReviews": 67,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "_id": "id_mwzzb6y7_r9en9",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "name": "AgriShield Mancozeb 75% WP Fungicide (1 Kg)",
+    "category": "Fungicides",
+    "sellerType": "seller",
+    "sellerId": "id_mwzzb6y6_b8qed",
+    "sellerName": "Kisan Suvidha Agro Chemicals",
+    "description": "Broad-spectrum contact fungicide with multi-site action. Effectively controls early blight, late blight, blast, and leaf spots.",
+    "price": 490,
+    "unit": "pack",
+    "availableQuantity": 180,
+    "images": [
+      "https://images.unsplash.com/photo-1592417817098-8f3d6910985b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Market Yard",
+      "district": "Sangli",
+      "state": "Maharashtra",
+      "pincode": "416416"
+    },
+    "contactDetails": {
+      "phone": "+91 98220 54321",
+      "email": "seller@agriamart.ai"
+    },
+    "fertilizerInfo": {
+      "usageInstructions": "Dissolve 2.5 grams per litre of water. Apply preventive foliar spray when disease symptoms first appear in the region.",
+      "safetyWarnings": "Poisonous. Wear rubber gloves, eye goggles, and protective mask during handling. Wash thoroughly after use.",
+      "activeIngredients": "Mancozeb 75% WP (Manganese + Zinc coordination complex)",
+      "targetCrops": "Tomato, Potato, Chilli, Paddy, Grapes, Apple",
+      "npkRatio": "N/A"
+    },
+    "status": "approved",
+    "rating": 4.8,
+    "numReviews": 41,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "_id": "id_mwzzb6y7_i6kzn",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "name": "BioNeem 10,000 PPM Pure Cold Pressed Bio-Pesticide (1 Litre)",
+    "category": "Organic Fertilizers",
+    "sellerType": "seller",
+    "sellerId": "id_mwzzb6y6_b8qed",
+    "sellerName": "Kisan Suvidha Agro Chemicals",
+    "description": "Certified 100% organic botanical insecticide and anti-fungal extract. Suppresses whiteflies, thrips, caterpillars, and powdery mildew.",
+    "price": 580,
+    "unit": "litre",
+    "availableQuantity": 210,
+    "images": [
+      "https://images.unsplash.com/photo-1628352081506-83c43123ed6d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Market Yard",
+      "district": "Sangli",
+      "state": "Maharashtra",
+      "pincode": "416416"
+    },
+    "contactDetails": {
+      "phone": "+91 98220 54321",
+      "email": "seller@agriamart.ai"
+    },
+    "fertilizerInfo": {
+      "usageInstructions": "Mix 3-5 ml per litre of clean water along with 1 ml organic wetting agent. Spray in evening hours.",
+      "safetyWarnings": "Non-toxic to beneficial bees and earthworms when used as instructed. Safe for organic farming.",
+      "activeIngredients": "Azadirachtin 1.0% w/w (10,000 PPM) + Neem limnoids",
+      "targetCrops": "All agricultural, fruit, and vegetable crops",
+      "npkRatio": "Bio-Organic"
+    },
+    "status": "approved",
+    "rating": 4.9,
+    "numReviews": 32,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "_id": "id_mwzzb6y7_qn57l",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:57:45.407Z",
+    "name": "BeamShield Tricyclazole 75% WP Rice Blast Fungicide (250g)",
+    "category": "Fungicides",
+    "sellerType": "seller",
+    "sellerId": "id_mwzzb6y6_b8qed",
+    "sellerName": "Kisan Suvidha Agro Chemicals",
+    "description": "Gold standard systemic blast protector for paddy crops. Inhibits melanin biosynthesis in Magnaporthe oryzae.",
+    "price": 360,
+    "unit": "pack",
+    "availableQuantity": 139,
+    "images": [
+      "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Market Yard",
+      "district": "Sangli",
+      "state": "Maharashtra",
+      "pincode": "416416"
+    },
+    "contactDetails": {
+      "phone": "+91 98220 54321",
+      "email": "seller@agriamart.ai"
+    },
+    "fertilizerInfo": {
+      "usageInstructions": "Apply 0.6 g/L of water at active tillering and panicle emergence.",
+      "safetyWarnings": "Schedule protective spray before rainfall or high morning dew periods.",
+      "activeIngredients": "Tricyclazole 75% WP",
+      "targetCrops": "Paddy (Rice)",
+      "npkRatio": "N/A"
+    },
+    "status": "approved",
+    "rating": 4.8,
+    "numReviews": 18,
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "_id": "id_mwzzb6y7_mbfsc",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "name": "DripMaster Complete 1-Acre Drip Irrigation Kit",
+    "category": "Irrigation Equipment",
+    "sellerType": "seller",
+    "sellerId": "id_mwzzb6y6_b8qed",
+    "sellerName": "Kisan Suvidha Agro Chemicals",
+    "description": "Comprehensive ISI-marked 16mm inline drip kit with screen filter, venturi fertigation injector, flush valves, and connectors.",
+    "price": 12500,
+    "unit": "piece",
+    "availableQuantity": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Market Yard",
+      "district": "Sangli",
+      "state": "Maharashtra",
+      "pincode": "416416"
+    },
+    "contactDetails": {
+      "phone": "+91 98220 54321",
+      "email": "seller@agriamart.ai"
+    },
+    "fertilizerInfo": {
+      "usageInstructions": "Connect main 63mm sub-main to screen filter, lay 16mm inline lateral lines spaced 40cm dripper pitch.",
+      "safetyWarnings": "Flush lateral ends weekly to prevent algae blockage.",
+      "activeIngredients": "Virgin grade UV-stabilized virgin polymer",
+      "targetCrops": "Vegetables, Sugarcane, Cotton, Banana, Orchards",
+      "npkRatio": "N/A"
+    },
+    "status": "approved",
+    "rating": 4.9,
+    "numReviews": 12,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "_id": "id_mwzzb6y7_ipqpk",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "name": "VectorCatch Yellow Sticky Traps (Pack of 25 Traps)",
+    "category": "Farming Equipment",
+    "sellerType": "seller",
+    "sellerId": "id_mwzzb6y6_b8qed",
+    "sellerName": "Kisan Suvidha Agro Chemicals",
+    "description": "Weatherproof high-tack yellow sticky sheets. Traps whiteflies, thrips, leaf miners, and aphids without pesticide residues.",
+    "price": 450,
+    "unit": "pack",
+    "availableQuantity": 95,
+    "images": [
+      "https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&w=800&q=80"
+    ],
+    "location": {
+      "village": "Market Yard",
+      "district": "Sangli",
+      "state": "Maharashtra",
+      "pincode": "416416"
+    },
+    "contactDetails": {
+      "phone": "+91 98220 54321",
+      "email": "seller@agriamart.ai"
+    },
+    "fertilizerInfo": {
+      "usageInstructions": "Hang 15-20 traps per acre at canopy height in crop rows.",
+      "safetyWarnings": "Eco-friendly and non-toxic.",
+      "activeIngredients": "Non-drying hot melt adhesive",
+      "targetCrops": "Tomato, Chilli, Cotton, Papaya, Greenhouse vegetables",
+      "npkRatio": "N/A"
+    },
+    "status": "approved",
+    "rating": 4.7,
+    "numReviews": 22,
+    "inStock": true,
+    "featured": false
+  }
+]

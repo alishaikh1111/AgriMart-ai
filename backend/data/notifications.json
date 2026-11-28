@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "id_mx000thj_drh60",
+    "createdAt": "2026-11-28T05:57:45.415Z",
+    "updatedAt": "2026-11-28T05:57:45.415Z",
+    "recipientId": "id_mwzzb6y6_b8qed",
+    "title": "New Order Received!",
+    "message": "You received an order for 1 pack of BeamShield Tricyclazole 75% WP Rice Blast Fungicide (250g) (Order: #AGRI-945065).",
+    "type": "order",
+    "isRead": false
+  }
+]

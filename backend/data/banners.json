@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "id_mwzzb6y7_y3bs7",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "title": "Empowering Farmers with AI and Technology",
+    "subtitle": "Buy agricultural products, sell your harvest, and protect your crops with intelligent AI technology.",
+    "image": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=80",
+    "link": "/products",
+    "active": true
+  },
+  {
+    "_id": "id_mwzzb6y7_tjy9x",
+    "createdAt": "2026-11-28T05:37:49.807Z",
+    "updatedAt": "2026-11-28T05:37:49.807Z",
+    "title": "AI Crop Doctor: Instant Leaf Diagnosis",
+    "subtitle": "Detect 38+ plant diseases in seconds, receive safe treatment advice, and procure certified remedies.",
+    "image": "https://images.unsplash.com/photo-1592417817098-8f3d6910985b?auto=format&fit=crop&w=1600&q=80",
+    "link": "/crop-doctor",
+    "active": true
+  }
+]
